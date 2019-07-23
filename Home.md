@@ -10,3 +10,8 @@ Welcome to the workHard wiki!
           node环境：无论是否在严格模式下，在全局执行环境中（在任何函数体外部），this都是空对象{}
        2. 是否new绑定
           如果是new绑定，冰洁构造函数中没有返回function或者是object，那么this指向这个新对象
+         function Super(age) {
+	     this.age = age;
+         }
+         var instance = new Super('26')
+         console.log(instance.age) --26
